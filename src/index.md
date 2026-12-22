@@ -1,5 +1,5 @@
 ---
-title: "Central knowledge base for Hefti."
+title: "Central knowledge base for Corp Hefti."
 headline: "The magnificent docs"
 btns:
 -
