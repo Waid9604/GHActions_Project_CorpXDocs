@@ -17,11 +17,11 @@ overview:
 -
     title: "Getting Started"
     url: "/getting-started/"
-    description: "Start here if you are new to CorpX."
+    description: "Start here if you are new to Corp Hefti."
 -
     title: "Contribute"
     url: "/contribute/"
-    description: "Learn how to contribute to CorpX docs."
+    description: "Learn how to contribute to Corp Hefti docs."
 faqs:
 -
     title: "Why have centralised docs for the company?"
