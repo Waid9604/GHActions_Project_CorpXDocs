@@ -17,11 +17,11 @@ overview:
 -
     title: "Getting Started"
     url: "/getting-started/"
-    description: "Start here if you are new to Corp Matthias Hefti."
+    description: "Start here if you are new to Corp M. Hefti."
 -
     title: "Contribute"
     url: "/contribute/"
-    description: "Learn how to contribute to Corp Matthias Hefti docs."
+    description: "Learn how to contribute to Corp M. Hefti docs."
 faqs:
 -
     title: "Why have centralised docs for the company?"
